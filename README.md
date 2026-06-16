@@ -1,6 +1,6 @@
-# Hey, I'm Syed Shahbaz Jilani
+# Hey, I'm Syed Shahbaz :) 
 
-I'm a Computer Science student at Majan University College, Oman, interested in software engineering, data-driven applications, and machine learning. I enjoy building practical projects that solve real problems and continuously improving my skills through hands-on development.
+I'm a Computer Science student at Majan University College, Oman, interested in software engineering, data-driven applications, and machine learning. I enjoy building practical projects that solve real-world problems and continuously improving my skills through hands-on development.
 
 Currently looking for internship opportunities and aiming to grow as a software engineer.
 
@@ -8,51 +8,46 @@ Currently looking for internship opportunities and aiming to grow as a software 
 
 ## Tech Stack
 
-### Languages
+**Languages**
+`Python` `Java` `SQL`
 
-Python • Java • SQL
+**Data & Machine Learning**
+`Pandas` `NumPy` `Scikit-Learn`
 
-### Data & Machine Learning
+**Backend & APIs**
+`FastAPI` `REST APIs`
 
-Pandas • NumPy • Scikit-Learn
+**Databases**
+`SQLite` `MySQL`
 
-### Backend & APIs
-
-FastAPI • REST APIs
-
-### Databases
-
-SQLite • MySQL
-
-### Tools
-
-Git • GitHub • VS Code
+**Tools**
+`Git` `GitHub` `VS Code`
 
 ---
 
 ## Projects
 
-### FootySense — AI-Powered Football Match Predictor
+### [FootySense — AI-Powered Football Match Predictor](https://github.com/Syed-Shahbaz27/FootySense)
 
 A full-stack predictive analytics web application that predicts Premier League match outcomes using historical match statistics and machine learning models.
 
-**Tech:** Python • FastAPI • Scikit-Learn • Pandas • SQLite • REST APIs
+`Python` `FastAPI` `Scikit-Learn` `Pandas` `SQLite` `REST API`
 
 ---
 
-### TechHorizon Sales Analytics Dashboard
+### [TechHorizon Sales Analytics Dashboard](https://github.com/Syed-Shahbaz27/techhorizon-dashboard)
 
 An interactive data analytics dashboard developed during the TechHorizon internship. It allows users to upload sales datasets, analyze KPIs, visualize trends through interactive charts, and export analytical reports.
 
-**Tech:** Python • Streamlit • Pandas • Plotly
+`Python` `Streamlit` `Pandas` `Plotly`
 
 ---
 
-### Movie Recommendation System
+### [Movie Recommendation System](https://github.com/Syed-Shahbaz27/Movie-Recommendation-System)
 
 A machine learning recommendation engine built using user-based collaborative filtering and cosine similarity on the MovieLens dataset to generate personalized movie recommendations.
 
-**Tech:** Python • Scikit-Learn • Pandas • NumPy • Matplotlib
+`Python` `Scikit-Learn` `Pandas` `NumPy` `Matplotlib`
 
 ---
 
@@ -67,10 +62,10 @@ A machine learning recommendation engine built using user-based collaborative fi
 
 ## Outside of Code
 
-When I'm not coding, I'm probably watching anime, following football, or rewatching Hunter × Hunter and pretending the ending of the Chimera Ant arc didn't destroy me (spoiler alert it still haunts me in a good way to this day).
+When I'm not coding, I'm probably watching anime, following football, or arguing that Hunter × Hunter's Chimera Ant arc is one of the greatest stories ever written.
 
 ---
 
 ## Get in Touch
 
-LinkedIn: [https://www.linkedin.com/in/syed-shahbaz-jilani-816052253/]
+[LinkedIn](https://www.linkedin.com/in/syed-shahbaz-jilani-816052253/)
