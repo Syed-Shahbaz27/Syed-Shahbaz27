@@ -27,7 +27,7 @@ Currently looking for internship opportunities and aiming to grow as a software 
 
 ## Projects
 
-### [FootySense — AI-Powered Football Match Predictor](https://github.com/Syed-Shahbaz27/FootySense)
+### [FootySense — ML-Powered Football Match Predictor](https://github.com/Syed-Shahbaz27/FootySense)
 
 A full-stack predictive analytics web application that predicts Premier League match outcomes using historical match statistics and machine learning models.
 
